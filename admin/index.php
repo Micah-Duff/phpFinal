@@ -5,6 +5,7 @@ $pdo = get_pdo();
 
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $deleteId = filter_var($_POST['delete_id'] ?? '', FILTER_VALIDATE_INT);
+    // Statements to delete all registrations tied to an event first, then clearing the database of said event
     if ($deleteId) {
         $statement = $pdo->prepare('DELETE FROM registrations WHERE event_id = ?');
         $statement->execute([$deleteId]);

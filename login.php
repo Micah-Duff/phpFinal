@@ -7,6 +7,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $username = trim($_POST['username'] ?? '');
     $password = $_POST['password'] ?? '';
 
+    // SELECT statement to check login against admins in database
     $statement = $pdo->prepare('SELECT id, password_hash FROM admins WHERE username = ?');
     $statement->execute([$username]);
     $admin = $statement->fetch();
