@@ -15,3 +15,4 @@
         <a href="<?= BASE_URL ?>/login.php">Admin Login</a>
     <?php endif; ?> 
 </nav>
+<main>
