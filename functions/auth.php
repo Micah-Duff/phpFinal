@@ -7,7 +7,7 @@ function is_admin_logged_in() {
 // Function to make any desired page require an admin login
 function require_admin() {
     if (!is_admin_logged_in()) {
-        header('Location: /login.php');
+        header('Location: ' . BASE_URL .  '/login.php');
         exit;
     }
 }

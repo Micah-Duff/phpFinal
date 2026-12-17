@@ -15,7 +15,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         session_regenerate_id(true);
         $_SESSION['admin_id'] = $admin['id'];
         set_flash('Successfully logged in.');
-        header('Location: /admin/index.php');
+        header('Location: ' . BASE_URL . '/admin/index.php');
         exit;
     }
     $error = 'Invalid username or password. Try again.';
