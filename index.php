@@ -17,7 +17,7 @@ include __DIR__ . '/partials/header.php';
     <ul>
     <?php foreach ($events as $event): ?>
         <li>
-            <a href="event.php?id<?= (int)$event['id'] ?>"><?= e($event['title']) ?></a>
+            <a href="event.php?id=<?= (int)$event['id'] ?>"><?= e($event['title']) ?></a>
             <?= e(format_event_date($event['event_date'])) ?> at <?= e($event['location']) ?>
         </li>
     <?php endforeach; ?>
