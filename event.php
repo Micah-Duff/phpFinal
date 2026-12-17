@@ -32,7 +32,7 @@ if ($event && $_SERVER['REQUEST_METHOD'] === 'POST') {
     if(!$errors) {
         $statement = $pdo->prepare('INSERT INTO registrations (event_id, name, email) VALUES (?, ?, ?)');
         $statement->execute([$event['id'], $name, $email]);
-        $confirmation = 'Thanks,' . $name . '! You are now regisistered to co-stream for ' . $event['title'] . '.';
+        $confirmation = 'Thanks, ' . $name . '! You are now regisistered to co-stream for ' . $event['title'] . '.';
         $name = '';
         $email = '';
     }
